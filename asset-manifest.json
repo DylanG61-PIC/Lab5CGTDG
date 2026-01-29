@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Lab5CGTDG/static/css/main.e6c13ad2.css",
+    "main.js": "/Lab5CGTDG/static/js/main.4d423dc0.js",
+    "static/js/453.199c85dd.chunk.js": "/Lab5CGTDG/static/js/453.199c85dd.chunk.js",
+    "index.html": "/Lab5CGTDG/index.html",
+    "main.e6c13ad2.css.map": "/Lab5CGTDG/static/css/main.e6c13ad2.css.map",
+    "main.4d423dc0.js.map": "/Lab5CGTDG/static/js/main.4d423dc0.js.map",
+    "453.199c85dd.chunk.js.map": "/Lab5CGTDG/static/js/453.199c85dd.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.4d423dc0.js"
+  ]
+}
